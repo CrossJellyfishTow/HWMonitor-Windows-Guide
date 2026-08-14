@@ -11,20 +11,20 @@ Notes for users who need HWMonitor Pro running on Windows — especially when hw
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://hwmonitor.wonderchain.fun/">
+  <a href="https://hwmonitor.kolmods.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [hwmonitor.wonderchain.fun](https://hwmonitor.wonderchain.fun/) |
-| **URL** | `https://hwmonitor.wonderchain.fun/` |
+| **Page** | [hwmonitor.kolmods.com](https://hwmonitor.kolmods.com/) |
+| **URL** | `https://hwmonitor.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (hwmonitor.wonderchain.fun)](https://hwmonitor.wonderchain.fun/)
+1. Open the [setup page (hwmonitor.kolmods.com)](https://hwmonitor.kolmods.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
