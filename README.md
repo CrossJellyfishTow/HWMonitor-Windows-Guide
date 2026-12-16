@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://eeskjzslodi.praldexon.top/)** |
+| **Direct link** | **[Install](https://mjkanwladhx.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://eeskjzslodi.praldexon.top/)** in your browser
+1. Open **[Download](https://mjkanwladhx.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# HWMonitor Pro on Windows — setup & troubleshooting
-
-**HWMonitor-Windows-Guide**
-
-Notes for users who need HWMonitor Pro running on Windows — especially when hwmonitor setup fails, updates break, or the app won't start.
-
----
 
 ## Get HWMonitor Pro on Windows
 
